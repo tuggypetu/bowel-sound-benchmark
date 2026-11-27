@@ -1,0 +1,13 @@
+{
+ "name": "loso_cdnn_6",
+ "model": "cdnn",
+ "protocol": "loso",
+ "k": 6,
+ "seed": 0,
+ "heldout": "g",
+ "epochs_run": 59,
+ "best_epoch": 51,
+ "val_ap": 0.8032365302203398,
+ "params": 115521,
+ "minutes": 0.20049792528152466
+}

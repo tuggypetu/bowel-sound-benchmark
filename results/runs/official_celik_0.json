@@ -1,0 +1,15 @@
+{
+ "name": "official_celik_0",
+ "model": "celik",
+ "protocol": "official",
+ "k": 0,
+ "seed": 0,
+ "heldout": "official test",
+ "epochs_run": 49,
+ "best_epoch": 42,
+ "val_f1": 0.8131955484896661,
+ "params": 373217,
+ "minutes": 18.457779876391093,
+ "batch": 128,
+ "lr": 0.0005
+}

@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# dataset and large outputs are not part of the repository
+data/
+features/
+*.npz
+*.npy
+*.ckpt.pt
+*.ckpt.pt.tmp
+.DS_Store

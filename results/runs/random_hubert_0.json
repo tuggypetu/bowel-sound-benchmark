@@ -1,0 +1,13 @@
+{
+ "name": "random_hubert_0",
+ "model": "hubert",
+ "protocol": "random",
+ "k": 0,
+ "seed": 0,
+ "heldout": "random 15%",
+ "epochs_run": 28,
+ "best_epoch": 20,
+ "val_ap": 0.8541539438344579,
+ "params": 174593,
+ "minutes": 0.13586705525716145
+}

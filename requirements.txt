@@ -1,0 +1,12 @@
+# Core (data index, splits, metrics, statistics)
+numpy
+pandas
+scipy
+# Feature extraction and models
+PyWavelets
+torch
+torchaudio
+transformers   # fallback for HuBERT weights if torchaudio's pipeline is unavailable
+# Notebook utilities and figures
+psutil
+matplotlib

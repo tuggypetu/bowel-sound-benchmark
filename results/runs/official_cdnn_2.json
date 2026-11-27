@@ -1,0 +1,13 @@
+{
+ "name": "official_cdnn_2",
+ "model": "cdnn",
+ "protocol": "official",
+ "k": 2,
+ "seed": 2,
+ "heldout": "official test",
+ "epochs_run": 43,
+ "best_epoch": 35,
+ "val_ap": 0.8308904549815712,
+ "params": 115521,
+ "minutes": 0.11656444867451986
+}

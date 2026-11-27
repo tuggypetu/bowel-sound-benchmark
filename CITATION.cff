@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software or the split definitions, please cite it as below."
+title: "Subject-independent evaluation of bowel sound detectors: code, splits and results"
+type: software
+authors:
+  - family-names: Biswas
+    given-names: Siddhanth
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # add your ORCID iD
+license: MIT
+repository-code: "https://github.com/tuggypetu/bowel-sound-benchmark"
+keywords:
+  - bowel sounds
+  - sound event detection
+  - data leakage
+  - leave-one-subject-out
+  - benchmark

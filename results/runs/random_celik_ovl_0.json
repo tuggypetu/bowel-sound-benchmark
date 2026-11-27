@@ -1,0 +1,15 @@
+{
+ "name": "random_celik_ovl_0",
+ "model": "celik_ovl",
+ "protocol": "random",
+ "k": 0,
+ "seed": 0,
+ "heldout": "random 15%",
+ "epochs_run": 75,
+ "best_epoch": 68,
+ "val_f1": 0.953213494213248,
+ "params": 373217,
+ "minutes": 30.989410177866617,
+ "batch": 128,
+ "lr": 0.0005
+}

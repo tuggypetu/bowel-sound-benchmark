@@ -1,0 +1,13 @@
+{
+ "name": "random_crnn_2",
+ "model": "crnn",
+ "protocol": "random",
+ "k": 2,
+ "seed": 2,
+ "heldout": "random 15%",
+ "epochs_run": 46,
+ "best_epoch": 38,
+ "val_ap": 0.8747492130304025,
+ "params": 342281,
+ "minutes": 0.9005502502123515
+}

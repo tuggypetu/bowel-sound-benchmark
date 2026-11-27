@@ -1,0 +1,13 @@
+{
+ "name": "official_hubert_2",
+ "model": "hubert",
+ "protocol": "official",
+ "k": 2,
+ "seed": 2,
+ "heldout": "official test",
+ "epochs_run": 22,
+ "best_epoch": 14,
+ "val_ap": 0.8202597430478671,
+ "params": 174593,
+ "minutes": 0.087708314259847
+}

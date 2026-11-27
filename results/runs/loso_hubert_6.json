@@ -1,0 +1,13 @@
+{
+ "name": "loso_hubert_6",
+ "model": "hubert",
+ "protocol": "loso",
+ "k": 6,
+ "seed": 0,
+ "heldout": "g",
+ "epochs_run": 26,
+ "best_epoch": 18,
+ "val_ap": 0.8310281147707348,
+ "params": 174593,
+ "minutes": 0.12492985725402832
+}

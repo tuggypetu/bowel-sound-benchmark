@@ -1,0 +1,13 @@
+{
+ "name": "loso_crnn_8",
+ "model": "crnn",
+ "protocol": "loso",
+ "k": 8,
+ "seed": 0,
+ "heldout": "i",
+ "epochs_run": 36,
+ "best_epoch": 28,
+ "val_ap": 0.8597237867503257,
+ "params": 342281,
+ "minutes": 0.7472154259681701
+}

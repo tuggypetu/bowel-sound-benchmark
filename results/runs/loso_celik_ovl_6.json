@@ -1,0 +1,15 @@
+{
+ "name": "loso_celik_ovl_6",
+ "model": "celik_ovl",
+ "protocol": "loso",
+ "k": 6,
+ "seed": 0,
+ "heldout": "g",
+ "epochs_run": 81,
+ "best_epoch": 74,
+ "val_f1": 0.9570193285859614,
+ "params": 373217,
+ "minutes": 38.22047519683838,
+ "batch": 128,
+ "lr": 0.0005
+}

@@ -1,0 +1,13 @@
+{
+ "name": "official_crnn_0",
+ "model": "crnn",
+ "protocol": "official",
+ "k": 0,
+ "seed": 0,
+ "heldout": "official test",
+ "epochs_run": 49,
+ "best_epoch": 41,
+ "val_ap": 0.9165364762503226,
+ "params": 342281,
+ "minutes": 0.7418513695398966
+}
