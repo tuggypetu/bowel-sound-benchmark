@@ -37,15 +37,15 @@ order = wide.mean(axis=1).sort_values().index            # lowest mean F1 at the
 median_all = float(f1["f1"].median())
 
 plt.rcParams.update({"font.family": "serif", "font.serif": ["Times New Roman", "Times", "Liberation Serif", "DejaVu Serif"],
-                     "font.size": 7, "axes.linewidth": 0.5, "pdf.fonttype": 42, "ps.fonttype": 42})
-fig, ax = plt.subplots(figsize=(3.5, 3.15))
+                     "font.size": 8, "axes.linewidth": 0.5, "pdf.fonttype": 42, "ps.fonttype": 42})
+fig, ax = plt.subplots(figsize=(3.5, 3.3))
 for i, s in enumerate(order):
     row = wide.loc[s]
     ax.plot([row.min(), row.max()], [i, i], color="0.8", lw=3, solid_capstyle="round", zorder=1)
     for m in NAMES:
-        ax.scatter(row[m], i, s=11, zorder=3, linewidths=0, **STYLE[m])
+        ax.scatter(row[m], i, s=13, zorder=3, linewidths=0, **STYLE[m])
 ax.axvline(median_all, color="0.45", lw=0.6, ls="--", zorder=0)
-ax.text(median_all + 0.01, len(order) - 0.35, f"median {median_all:.2f}", fontsize=6, color="0.3", va="bottom")
+ax.text(median_all + 0.01, len(order) - 0.35, f"median {median_all:.2f}", fontsize=8, color="0.3", va="bottom")
 ax.set_yticks(range(len(order)))
 ax.set_yticklabels([f"{s} ({clips[s]})" for s in order])
 ax.set_ylim(-0.6, len(order) - 0.1)
@@ -57,9 +57,9 @@ ax.grid(axis="x", color="0.9", lw=0.4)
 ax.tick_params(length=2, width=0.5)
 for side in ("top", "right"):
     ax.spines[side].set_visible(False)
-handles = [plt.Line2D([], [], ls="", markersize=3.5, label=NAMES[m], **STYLE[m]) for m in NAMES]
+handles = [plt.Line2D([], [], ls="", markersize=4, label=NAMES[m], **STYLE[m]) for m in NAMES]
 ax.legend(handles=handles, loc="lower center", bbox_to_anchor=(0.45, 1.0), ncol=4, frameon=False,
-          handletextpad=0.2, columnspacing=0.8, fontsize=6.5)
+          handletextpad=0.1, columnspacing=0.6, fontsize=8)
 fig.tight_layout(pad=0.2)
 OUT.parent.mkdir(parents=True, exist_ok=True)
 fig.savefig(OUT)
