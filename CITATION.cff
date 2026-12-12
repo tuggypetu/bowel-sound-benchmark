@@ -2,11 +2,14 @@ cff-version: 1.2.0
 message: "If you use this software or the split definitions, please cite it as below."
 title: "Data leakage in bowel sound detection: a subject-independent benchmark (code, splits and results)"
 type: software
+version: "1.0"
+doi: "10.5281/zenodo.25120319"
 authors:
   - family-names: Biswas
     given-names: Siddhanth
     orcid: "https://orcid.org/0009-0001-7066-3964"
 license: MIT
+url: "https://doi.org/10.5281/zenodo.25120319"
 repository-code: "https://github.com/tuggypetu/bowel-sound-benchmark"
 keywords:
   - bowel sounds

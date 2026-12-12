@@ -1,5 +1,7 @@
 # Data leakage in bowel sound detection: a subject-independent benchmark
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25120319.svg)](https://doi.org/10.5281/zenodo.25120319)
+
 Code, split definitions and results for the paper
 
 > S. Biswas, "Data leakage in bowel sound detection: A subject-independent benchmark of four detectors," submitted to IEEE EMBC 2027.
@@ -64,6 +66,10 @@ If you use this code or the split definitions, please cite the paper above and t
 
 - J. Ficek, K. Radzikowski, J. K. Nowak, O. Yoshie, J. Walkowiak, and R. Nowak, "Analysis of gastrointestinal acoustic activity using deep neural networks," *Sensors*, vol. 21, no. 22, Art. no. 7602, 2021, doi:10.3390/s21227602.
 - R. Nowak, J. Nowak, J. Ficek, and K. Radzikowski, "Bowel sounds" (version 2), Kaggle, 2021, doi:10.34740/kaggle/dsv/2825527.
+
+To cite this code and the split definitions directly:
+
+- S. Biswas, "Data leakage in bowel sound detection: a subject-independent benchmark (code, splits and results)," v1.0, Zenodo, 2026, doi:10.5281/zenodo.25120319.
 
 A `CITATION.cff` file is included for GitHub and Zenodo.
 
