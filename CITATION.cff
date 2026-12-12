@@ -5,7 +5,7 @@ type: software
 authors:
   - family-names: Biswas
     given-names: Siddhanth
-    # orcid: "https://orcid.org/0000-0000-0000-0000"   # add your ORCID iD
+    orcid: "https://orcid.org/0009-0001-7066-3964"
 license: MIT
 repository-code: "https://github.com/tuggypetu/bowel-sound-benchmark"
 keywords:
