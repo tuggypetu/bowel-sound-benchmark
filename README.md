@@ -1,8 +1,8 @@
-# Subject-independent evaluation of bowel sound detectors
+# Data leakage in bowel sound detection: a subject-independent benchmark
 
 Code, split definitions and results for the paper
 
-> S. Biswas, "Subject-independent evaluation of bowel sound detectors: duplicated subjects and label-dependent framing inflate reported accuracy," submitted to IEEE EMBC 2027.
+> S. Biswas, "Data leakage in bowel sound detection: A subject-independent benchmark of four detectors," submitted to IEEE EMBC 2027.
 
 The benchmark evaluates four frame-level bowel sound detectors on the public dataset of Ficek et al. (2021) under three protocols: the official train/test split, a random 85/15 clip split, and leave-one-subject-out (LOSO) over 18 subjects.
 
